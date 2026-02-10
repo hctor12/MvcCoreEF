@@ -1,0 +1,24 @@
+﻿@model Hospital
+
+<h1 style="color:blue">Edit hospital</h1>
+
+<p>
+    <a asp-controller="Hospitales" asp-action="Index">
+
+        Back to list
+
+    </a>
+</p>
+
+<form method="post">
+    <input type="hidden" name="idhospital" value="@Model.IdHospital"/>
+    <label>Nombre</label>
+    <input type="text" name="nombre" value="@Model.Nombre" class="form-control" />
+    <label>Direccion</label>
+    <input type="text" name="direccion" value="@Model.Direccion" class="form-control" />
+    <label>Telefono</label>
+    <input type="text" name="telefono" value="@Model.Telefono" class="form-control" />
+    <label>Camas</label>
+    <input type="number" name="camas" value="@Model.Camas" class="form-control" />
+    <button class="btn btn-info my-2">Update</button>
+</form>

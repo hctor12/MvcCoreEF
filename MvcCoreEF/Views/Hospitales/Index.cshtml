@@ -1,0 +1,39 @@
+﻿@model List<Hospital>
+
+<h1>Hospitales EF</h1>
+
+<p>
+    <a asp-controller="Hospitales" asp-action="Create">Create new</a>
+</p>
+
+<table class="table table-warning">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Dirección</th>
+            <th>Teléfono</th>
+            <th></th>
+            <th></th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (Hospital hosp in Model)
+        {
+            <tr>
+                <td>@hosp.Nombre</td>
+                <td>@hosp.Direccion</td>
+                <td>@hosp.Telefono</td>
+                <td>
+                    <a class="btn btn-dark" asp-controller="Hospitales" asp-action="Details" asp-route-idhospital="@hosp.IdHospital">Details</a>
+                 </td>
+                <td>
+                    <a class="btn btn-info" asp-controller="Hospitales" asp-action="Edit" asp-route-idhospital="@hosp.IdHospital">Update</a>
+                </td>
+                <td>
+                    <a class="btn btn-danger" asp-controller="Hospitales" asp-action="Delete" asp-route-idhospital="@hosp.IdHospital">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

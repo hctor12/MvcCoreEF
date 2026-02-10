@@ -1,0 +1,15 @@
+﻿@model Hospital
+
+<h1>Details</h1>
+
+<p>
+    <a asp-controller="Hospitales" asp-action="Index">Back to List</a>
+</p>
+
+<ul class="list-group">
+    <li class="list-group-item">Id: @Model.IdHospital</li>
+    <li class="list-group-item">Nombre: @Model.Nombre</li>
+    <li class="list-group-item">Dirección: @Model.Direccion</li>
+    <li class="list-group-item">Teléfono: @Model.Telefono</li>
+    <li class="list-group-item">Num camas: @Model.Camas</li>
+</ul>
